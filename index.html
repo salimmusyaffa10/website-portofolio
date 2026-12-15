@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salim Musyaffa — The Digital Portfolio</title>
+<meta name="description" content="Portfolio of Salim Musyaffa: International Relations student, public speaker, MC, and youth development enthusiast. Connecting Ideas, People, and Possibilities.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="prog"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo" aria-label="Kembali ke Home">
+    <img src="assets/profil.jpeg" alt="Foto profil Salim Musyaffa">
+  </a>
+
+  <button id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button>
+
+  <nav id="menu" aria-label="Utama">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+  <i class="blob b1"></i>
+  <i class="blob b2"></i>
+
+  <div class="hero-text">
+
+    <h1 class="reveal">HELLO, I'M <em>SALIM.</em></h1>
+
+    <p class="tag reveal">
+      Connecting Ideas, People, and Possibilities.
+    </p>
+
+    <p class="reveal">
+      <strong>
+        International Relations Student | Public Speaker | Youth Development Enthusiast | Creative Strategist.
+      </strong>
+    </p>
+
+    <p class="reveal">
+      Driven by communication, leadership, creativity, and a passion for connecting people through meaningful experiences.
+    </p>
+
+    <div class="cta reveal">
+
+      <a class="btn mag" href="#experience">
+        Explore My Journey
+      </a>
+
+      <a class="btn alt mag"
+         href="assets/CV%20Salim%20Musyaffa%20(upgrading).pdf"
+         download="CV Salim Musyaffa.pdf">
+        Download My CV
+      </a>
+
+      <a class="btn ghost mag" href="#contact">
+        Let's Connect
+      </a>
+
+    </div>
+  </div>
+
+  <div class="hero-visual">
+
+    <div class="tilt photo">
+      <img src="assets/profil2.jpeg"
+           alt="Potret Salim Musyaffa"
+           onerror="this.remove()">
+
+      <span>
+        FOTO PROFIL<br>
+        <small>assets/profil2.jpeg</small>
+      </span>
+    </div>
+
+    <svg class="spin" viewBox="0 0 200 200" aria-hidden="true">
+      <defs>
+        <path id="c" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/>
+      </defs>
+
+      <text>
+        <textPath href="#c">
+          LEADERSHIP • COMMUNICATION • CREATIVITY • GLOBAL PERSPECTIVE •
+        </textPath>
+      </text>
+    </svg>
+
+    <span class="chip c1">Public Speaker</span>
+    <span class="chip c2">International Relations</span>
+    <span class="chip c3">Youth Development</span>
+    <span class="chip c4">Creative Strategist</span>
+
+  </div>
+
+  <a href="#about" class="scroll" aria-label="Scroll ke bawah">
+    <i></i>
+  </a>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="sec cream">
+
+  <h2 class="reveal">More Than Just a Title.</h2>
+
+  <p class="lead reveal">
+    An International Relations student at Universitas Darussalam Gontor with experience in student leadership, public speaking, international forums, and youth development initiatives. Actively engaged in organizational activities, community service, and cross-cultural programs. Interested in international affairs, strategic communication, and collaborative initiatives that contribute to social and youth development.
+  </p>
+
+  <div class="about-grid">
+
+    <button class="flip tilt" id="flip"
+            aria-pressed="false"
+            aria-label="Balik kartu identitas">
+
+      <span class="face front">
+
+        <span class="ph-sm">
+          <img src="assets/profil3.jpeg"
+               alt="Foto Salim Musyaffa"
+               onerror="this.remove()">
+        </span>
+
+        <b>SALIM MUSYAFFA</b>
+
+        <small>
+          International Relations Student<br>
+          Public Speaker<br>
+          Youth Development Enthusiast
+        </small>
+
+      </span>
+
+      <span class="face back">
+
+        <b>Profile</b>
+
+        <small>
+          Student leader, MC, and youth development enthusiast.
+
+          <br><br>
+
+          <u>Academic:</u>
+          B.A. International Relations, Universitas Darussalam Gontor (2024 – present).
+
+          <br><br>
+
+          <u>Interests:</u>
+          international affairs, strategic communication, collaborative initiatives.
+
+          <br><br>
+
+          <u>Focus:</u>
+          alumni networks, youth development, public speaking.
+        </small>
+
+      </span>
+
+    </button>
+
+    <div class="ids" id="ids"></div>
+
+  </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section id="experience" class="sec navy">
+
+  <h2 class="reveal">Every Experience Shapes a Story.</h2>
+
+  <ol class="timeline" id="timeline"></ol>
+
+  <button class="btn alt" id="toggleAll">
+    View All Experiences
+  </button>
+
+</section>
+
+
+<!-- MC / PUBLIC SPEAKING -->
+<section id="speaking" class="sec purple">
+
+  <h2 class="reveal">Giving Every Moment a Voice.</h2>
+
+  <div class="slider-nav">
+    <button id="prev" aria-label="Sebelumnya">←</button>
+    <button id="next" aria-label="Berikutnya">→</button>
+  </div>
+
+  <div class="slider"
+       id="slider"
+       tabindex="0"
+       aria-label="Galeri MC">
+  </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="sec cream">
+
+  <h2 class="reveal">Turning Ideas Into Experiences.</h2>
+
+  <div class="filters"
+       id="filters"
+       role="group"
+       aria-label="Filter proyek">
+  </div>
+
+  <div class="proj-grid" id="projs"></div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="sec yellow">
+
+  <h2 class="reveal">Milestones Along the Way.</h2>
+
+  <div class="ach-grid" id="achs"></div>
+
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education" class="sec cream">
+
+  <h2 class="reveal">Where My Journey Began.</h2>
+
+  <div class="edu" id="edu"></div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="sec navy">
+
+  <h2 class="reveal">What I Bring to the Table.</h2>
+
+  <div class="skill-grid" id="skillGrid"></div>
+
+</section>
+
+
+<!-- LANGUAGES -->
+<section id="languages" class="sec pink">
+
+  <h2 class="reveal">Communication Beyond Borders.</h2>
+
+  <div class="langs" id="langs"></div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="sec cream">
+
+  <h2 class="reveal">Have an Idea? Let's Make It Happen.</h2>
+
+  <p class="lead reveal">
+    Open to collaborations, speaking opportunities, professional connections, creative projects, and meaningful initiatives.
+  </p>
+
+  <div class="contact-grid">
+
+    <ul class="links">
+
+      <li>
+        <a href="mailto:salimmusyaffa10@gmail.com">
+          salimmusyaffa10@gmail.com
+        </a>
+        <button class="copy" data-copy="salimmusyaffa10@gmail.com">
+          Copy
+        </button>
+      </li>
+
+      <li>
+        <a href="https://wa.me/6282266168150"
+           target="_blank" rel="noopener">
+          WhatsApp +62 822-6616-8150
+        </a>
+        <button class="copy" data-copy="+6282266168150">
+          Copy
+        </button>
+      </li>
+
+      <li>
+        <a href="https://www.linkedin.com/in/muhammad-salim-musyaffa"
+           target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+        <button class="copy"
+                data-copy="https://www.linkedin.com/in/muhammad-salim-musyaffa">
+          Copy
+        </button>
+      </li>
+
+    </ul>
+
+
+    <form id="form">
+
+      <label>
+        Name
+        <input name="name" required autocomplete="name">
+      </label>
+
+      <label>
+        Email
+        <input name="email" type="email" required autocomplete="email">
+      </label>
+
+      <label>
+        Subject
+        <input name="subject" required>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="4" required></textarea>
+      </label>
+
+      <button class="btn mag" type="submit">
+        Send Message
+      </button>
+
+      <p id="formNote" role="status"></p>
+
+    </form>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="foot">
+
+  <p class="big">
+    Designed with Curiosity. Built with Purpose.
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/muhammad-salim-musyaffa"
+       target="_blank" rel="noopener">LinkedIn</a>
+
+    ·
+
+    <a href="mailto:salimmusyaffa10@gmail.com">Email</a>
+
+    ·
+
+    <a href="https://wa.me/6282266168150"
+       target="_blank" rel="noopener">WhatsApp</a>
+
+    ·
+
+    <a href="#home">Back to Top</a>
+  </p>
+
+  <p>© 2026 Salim Musyaffa. All Rights Reserved.</p>
+
+</footer>
+
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgm"
+       src="assets/backsound.mp3"
+       loop
+       preload="auto"
+       autoplay>
+</audio>
+
+<button id="snd"
+        aria-label="Putar musik latar"
+        aria-pressed="false"
+        title="Putar musik">
+  🔇
+</button>
+
+
+<!-- BACK TO TOP -->
+<button id="top" aria-label="Kembali ke atas">
+  ↑
+</button>
+
+
+<!-- IMAGE LIGHTBOX -->
+<dialog id="lb">
+
+  <button id="lbx" aria-label="Tutup">
+    ✕
+  </button>
+
+  <div class="lb-img"></div>
+
+  <p id="lbcap"></p>
+
+</dialog>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
